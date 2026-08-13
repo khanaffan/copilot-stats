@@ -79,6 +79,8 @@ copilot-stats org --org my-org   # org seat + premium-request spend
 
 ## Example output
 
+Sample data below is illustrative — repository, session and branch names are fabricated.
+
 ### `copilot-stats`
 
 ```
@@ -118,7 +120,7 @@ acme/checkout-service              main         464   99.6M    $826.53    1h 19m
 acme/billing-api                   main         426   95.2M    $824.83   54m 12s  2026-08-12
 invoice-pdf-spike                  -            178   69.4M    $601.73   48m 37s  2026-07-08
 ---------------------------------  ------  --------  ------  ---------  --------  ----------
-TOTAL (top 3 of 151)                            1,068  264.2M  $2,253.09    3h 2m
+TOTAL (top 3 of 151)                          1,068  264.2M  $2,253.09     3h 2m
 ```
 
 ### `copilot-stats daily --weekly`

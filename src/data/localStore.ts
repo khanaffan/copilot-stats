@@ -3,6 +3,7 @@ import type { SQLInputValue } from 'node:sqlite';
 import * as fs from 'node:fs';
 import * as os from 'node:os';
 import * as path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import type { UsageAggregate } from '../types.js';
 import { bucketKey, toDayKey } from '../util/dates.js';
 
@@ -445,8 +446,11 @@ export class LocalStore {
     } catch (directErr) {
       // Fall back: try opening via an immutable SQLite URI, which tolerates a
       // WAL that would otherwise require write access to check-point/recover.
+      // pathToFileURL is required for correctness here: a raw `file:${dbPath}`
+      // is not a valid SQLite URI once the path contains a space, a '?' or (on
+      // Windows) backslashes and a drive letter.
       try {
-        const uri = `file:${dbPath}?immutable=1`;
+        const uri = `${pathToFileURL(path.resolve(dbPath)).href}?immutable=1`;
         const db = new DatabaseSync(uri, { readOnly: true });
         db.prepare('SELECT 1').get();
         return new LocalStore(db, null);

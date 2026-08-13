@@ -17,7 +17,8 @@ It combines two data sources that normally live far apart:
 
 ## Install
 
-Requires **Node.js 20+** (uses the built-in `node:sqlite`; Node 22+ recommended). Zero runtime dependencies.
+Requires **Node.js 22.13+** (or 23.4+), which is where the built-in `node:sqlite` module became
+available without a flag. Zero runtime dependencies. Works on **macOS, Linux and Windows**.
 
 ```bash
 git clone https://github.com/khanaffan/copilot-stats.git && cd copilot-stats

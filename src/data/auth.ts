@@ -41,7 +41,11 @@ export async function resolveToken(explicit: string | null): Promise<ResolvedTok
 
 function tokenFromGhCli(): Promise<string | null> {
   return new Promise((resolve) => {
-    execFile('gh', ['auth', 'token'], { timeout: 10_000 }, (error, stdout) => {
+    // On Windows `gh` is frequently a .cmd/.bat shim (scoop, Chocolatey, npm),
+    // which execFile cannot spawn without a shell. The argv is a fixed
+    // constant, so there is no injection surface here.
+    const options = { timeout: 10_000, shell: process.platform === 'win32' };
+    execFile('gh', ['auth', 'token'], options, (error, stdout) => {
       if (error) {
         resolve(null);
         return;

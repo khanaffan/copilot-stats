@@ -1,0 +1,47 @@
+{
+  "name": "copilot-stats",
+  "version": "0.1.0",
+  "description": "Show GitHub Copilot usage statistics and costs in USD, from local Copilot CLI session data and GitHub org billing APIs.",
+  "type": "module",
+  "bin": {
+    "copilot-stats": "dist/cli.js"
+  },
+  "main": "dist/cli.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/postbuild.mjs",
+    "build:test": "tsc -p tsconfig.test.json && node scripts/postbuild.mjs",
+    "dev": "tsc -p tsconfig.json --watch",
+    "test": "npm run build:test && node --test \"dist-test/test/**/*.test.js\"",
+    "clean": "rm -rf dist dist-test"
+  },
+  "keywords": [
+    "github",
+    "copilot",
+    "usage",
+    "cost",
+    "stats",
+    "cli",
+    "tokens",
+    "billing"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khanaffan/copilot-stats.git"
+  },
+  "bugs": {
+    "url": "https://github.com/khanaffan/copilot-stats/issues"
+  },
+  "homepage": "https://github.com/khanaffan/copilot-stats#readme",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

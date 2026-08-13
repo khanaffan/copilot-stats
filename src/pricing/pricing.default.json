@@ -1,0 +1,174 @@
+{
+  "pricingVersion": "2026.08.1",
+  "updated": "2026-08-13",
+  "currency": "USD",
+  "usdPerAiu": 0.05,
+  "seatPricePerMonth": 39,
+  "premiumRequestPrice": 0.04,
+  "fxRates": {
+    "USD": 1,
+    "EUR": 0.92,
+    "GBP": 0.78,
+    "CAD": 1.36,
+    "AUD": 1.5,
+    "INR": 83.5,
+    "JPY": 152
+  },
+  "_comment": "Token rates are USD per 1,000,000 tokens. These are list-price approximations for the underlying model families and are user-overridable via ~/.copilot-stats/pricing.json. They are NOT what GitHub charges you for Copilot, which is seat-based.",
+  "models": {
+    "claude-opus-5": {
+      "input": 15,
+      "output": 75,
+      "cacheRead": 1.5,
+      "cacheWrite": 18.75,
+      "reasoning": 75
+    },
+    "claude-opus-4.8": {
+      "input": 15,
+      "output": 75,
+      "cacheRead": 1.5,
+      "cacheWrite": 18.75,
+      "reasoning": 75
+    },
+    "claude-opus-4.7": {
+      "input": 15,
+      "output": 75,
+      "cacheRead": 1.5,
+      "cacheWrite": 18.75,
+      "reasoning": 75
+    },
+    "claude-opus-4.6": {
+      "input": 15,
+      "output": 75,
+      "cacheRead": 1.5,
+      "cacheWrite": 18.75,
+      "reasoning": 75
+    },
+    "claude-opus-4.5": {
+      "input": 5,
+      "output": 25,
+      "cacheRead": 0.5,
+      "cacheWrite": 6.25,
+      "reasoning": 25
+    },
+    "claude-fable-5": {
+      "input": 15,
+      "output": 75,
+      "cacheRead": 1.5,
+      "cacheWrite": 18.75,
+      "reasoning": 75
+    },
+    "claude-sonnet-5": {
+      "input": 3,
+      "output": 15,
+      "cacheRead": 0.3,
+      "cacheWrite": 3.75,
+      "reasoning": 15
+    },
+    "claude-sonnet-4.6": {
+      "input": 3,
+      "output": 15,
+      "cacheRead": 0.3,
+      "cacheWrite": 3.75,
+      "reasoning": 15
+    },
+    "claude-sonnet-4.5": {
+      "input": 3,
+      "output": 15,
+      "cacheRead": 0.3,
+      "cacheWrite": 3.75,
+      "reasoning": 15
+    },
+    "claude-haiku-4.5": {
+      "input": 1,
+      "output": 5,
+      "cacheRead": 0.1,
+      "cacheWrite": 1.25,
+      "reasoning": 5
+    },
+    "gpt-5.6-sol": {
+      "input": 1.25,
+      "output": 10,
+      "cacheRead": 0.125,
+      "cacheWrite": 1.25,
+      "reasoning": 10
+    },
+    "gpt-5.6-terra": {
+      "input": 1.25,
+      "output": 10,
+      "cacheRead": 0.125,
+      "cacheWrite": 1.25,
+      "reasoning": 10
+    },
+    "gpt-5.6-luna": {
+      "input": 1.25,
+      "output": 10,
+      "cacheRead": 0.125,
+      "cacheWrite": 1.25,
+      "reasoning": 10
+    },
+    "gpt-5.5": {
+      "input": 1.25,
+      "output": 10,
+      "cacheRead": 0.125,
+      "cacheWrite": 1.25,
+      "reasoning": 10
+    },
+    "gpt-5.4": {
+      "input": 1.25,
+      "output": 10,
+      "cacheRead": 0.125,
+      "cacheWrite": 1.25,
+      "reasoning": 10
+    },
+    "gpt-5.4-mini": {
+      "input": 0.25,
+      "output": 2,
+      "cacheRead": 0.025,
+      "cacheWrite": 0.25,
+      "reasoning": 2
+    },
+    "gpt-5.3-codex": {
+      "input": 1.25,
+      "output": 10,
+      "cacheRead": 0.125,
+      "cacheWrite": 1.25,
+      "reasoning": 10
+    },
+    "gpt-5-mini": {
+      "input": 0.25,
+      "output": 2,
+      "cacheRead": 0.025,
+      "cacheWrite": 0.25,
+      "reasoning": 2
+    },
+    "gemini-3.1-pro-preview": {
+      "input": 1.25,
+      "output": 10,
+      "cacheRead": 0.3125,
+      "cacheWrite": 1.625,
+      "reasoning": 10
+    },
+    "gemini-3.6-flash": {
+      "input": 0.3,
+      "output": 2.5,
+      "cacheRead": 0.075,
+      "cacheWrite": 0.3833,
+      "reasoning": 2.5
+    },
+    "gemini-3.5-flash": {
+      "input": 0.3,
+      "output": 2.5,
+      "cacheRead": 0.075,
+      "cacheWrite": 0.3833,
+      "reasoning": 2.5
+    },
+    "mai-code-1-flash-picker": {
+      "input": 0.15,
+      "output": 0.6,
+      "cacheRead": 0.0375,
+      "cacheWrite": 0.1875,
+      "reasoning": 0.6
+    }
+  }
+}
